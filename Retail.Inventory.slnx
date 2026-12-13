@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Retail.Inventory.Api/Retail.Inventory.Api.csproj" />
+    <Project Path="src/Retail.Inventory.Application/Retail.Inventory.Application.csproj" />
+    <Project Path="src/Retail.Inventory.Domain/Retail.Inventory.Domain.csproj" />
+    <Project Path="src/Retail.Inventory.Infrastructure/Retail.Inventory.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Retail.Inventory.UnitTests/Retail.Inventory.UnitTests.csproj" />
+  </Folder>
+</Solution>
